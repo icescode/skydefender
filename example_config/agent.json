@@ -1,0 +1,10 @@
+{
+    "agent_id": "AG_7c04d0d9b152_HARDI-MACBOOKAIR7-2_192_168_1_42",
+    "cc_address": "127.0.0.1:50051",
+    "db_path": "/tmp/skydefender_agent2.db",
+    "tls_config": {
+        "ca_cert": "/home/hardi/Development/SkyDefender/snakeoil/ca.crt", 
+        "client_cert": "/home/hardi/Development/SkyDefender/snakeoil/agent.crt",
+        "client_key": "/home/hardi/Development/SkyDefender/snakeoil/agent.key"
+    }
+}

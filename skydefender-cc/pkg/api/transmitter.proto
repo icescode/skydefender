@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package transmitter;
+
+// Wajib menggunakan path unik
+option go_package = "github.com/hardi/skydefender-cc/pkg/api;transmitter";
+
+// Layanan CC
+service AgentReporter {
+  rpc ReportEvent (SecurityEvent) returns (ReportResponse);
+  rpc ReportBulkEvents (stream SecurityEvent) returns (ReportResponse);
+  rpc RequestBlacklist (AgentPing) returns (BlacklistMetadata);
+  rpc StatusCheck (AgentPing) returns (ReportResponse);
+}
+
+message SecurityEvent {
+  string agent_id = 1;
+  string hostname = 2;              // <--- TAMBAHKAN INI
+  string timestamp_utc = 3;         // <--- TAMBAHKAN INI
+  string event_type = 4;
+  string severity = 5;
+  string event_data_json = 7;
+}
+// Struktur Pesan
+
+message AgentPing { string agent_id = 1; }
+message ReportResponse { bool success = 1; string message = 2; }
+message BlacklistMetadata {
+    string url = 1;
+    string sha256_checksum = 2;
+    string version = 3;
+}

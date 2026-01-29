@@ -1,0 +1,5 @@
+{
+    "cpu_threshold_percent": 20.0,
+    "ram_threshold_percent": 60.0,
+    "db_size_threshold_mb": 10
+}

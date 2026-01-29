@@ -1,0 +1,8 @@
+{
+    "host": "localhost",
+    "port": 5432,
+    "user": "hardi",
+    "password": "592911",
+    "dbname": "cc_server",
+    "sslmode": "disable"
+}

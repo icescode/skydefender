@@ -1,0 +1,6 @@
+{
+    "monitored_logs": [
+        "/var/log/auth.log",
+        "/var/log/syslog"
+    ]
+}
